@@ -160,6 +160,7 @@ Computer vision in more depth, then reinforcement learning, generative AI, and a
 
 Imad Saeed
 GitHub: [ImadSaeed](https://github.com/ImadSaeed)
+Linkedln: [Imad Saeed](https://www.linkedin.com/in/imad-saeed-4633b8299/) 
 Email: imadsaeedcash@gmail.com
 
 If this roadmap helps you, star the repository and share it with someone who wants to learn the deep way.
