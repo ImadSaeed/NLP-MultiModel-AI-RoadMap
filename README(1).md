@@ -1,13 +1,12 @@
 # NLP-MultiModel-AI-RoadMap
 
 ```
-imad@roadmap:~$ cat about.txt
 
   From a single token to a model that sees and speaks.
   22 lectures. 4 months. Every one derived by hand,
   rebuilt from scratch, then tested on a real task.
 
-  author    : Imad Saeed  (github.com/ImadSaeed)
+  author    : Imad Saeed  
   started   : 2026-08-11
   finished  : 2026-12-17
   stack     : Python, PyTorch, Hugging Face, Colab, Kaggle
