@@ -118,15 +118,14 @@ tokens --> embeddings --> RNN / LSTM / GRU --> Seq2Seq + attention
 
 Part 1: tokenization to NMT
 
-![Roadmap part 1](Images/Screenshot_2026-12-18_194613.png)
+![Roadmap part 1](Images/Screenshot 2026-12-18 194636.png)
 
 Part 2: Transformers, BERT, GPT, PEFT
 
-![Roadmap part 2](Images/Screenshot_2026-12-18_194636.png)
-
+![Roadmap part 2](Images/Screenshot 2026-12-18 194613.png)
 Part 3: ViT, fusion, captioning, benchmarking
 
-![Roadmap part 3](Images/Screenshot_2026-12-18_194649.png)
+![Roadmap part 3](Images/Screenshot 2026-12-18 194649.png)
 
 ---
 
